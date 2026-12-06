@@ -1,0 +1,17 @@
+{
+  "name": "@eco/browser-preferences",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

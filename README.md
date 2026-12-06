@@ -1,0 +1,15 @@
+# ECO browser preferences
+
+This package provides small, site-scoped browser preference helpers for ECO client sites.
+
+It is for non-sensitive preferences only. It does not create, read, or store GitHub credentials, OAuth tokens, authentication sessions, or account records. Keep authentication in the server-side auth service.
+
+```js
+import { createEcoBrowserPreferences } from '@eco/browser-preferences';
+
+const preferences = createEcoBrowserPreferences('eco');
+preferences.setCookie('eco-theme', 'dark');
+const theme = preferences.readCookie('eco-theme');
+```
+
+Use a distinct prefix when a site already has one, so existing preference names and values remain intact. Cookies are host-scoped by default; separate `github.io` sites cannot share them. Preference cookies use `Path=/` and `SameSite=Lax`, and are marked `Secure` on HTTPS. Do not store sensitive or large values in them.
