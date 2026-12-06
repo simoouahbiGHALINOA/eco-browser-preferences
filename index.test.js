@@ -52,6 +52,9 @@ test('keeps preferences scoped to the configured site prefix', () => {
     assert.equal(getWrittenCookie().startsWith('noa-world-theme=soft;'), true);
     assert.equal(preferences.storageKeys.cookieTheme, 'noa-world-theme');
     assert.equal(preferences.storageKeys.cookieMusicShuffle, 'noa-world-music-shuffle');
+    assert.equal(preferences.storageKeys.cookieTextScale, 'noa-world-text-scale');
+    assert.equal(preferences.storageKeys.cookieReducedMotion, 'noa-world-reduced-motion');
+    assert.equal(preferences.storageKeys.cookieDensity, 'noa-world-density');
   });
 });
 

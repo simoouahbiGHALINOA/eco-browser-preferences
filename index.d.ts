@@ -6,6 +6,9 @@ export interface EcoBrowserPreferences {
     cookieMusicVolume: string;
     cookieMusicMuted: string;
     cookieMusicShuffle: string;
+    cookieTextScale: string;
+    cookieReducedMotion: string;
+    cookieDensity: string;
   }>;
   readSessionPreference(key: string): string | null;
   writeSessionPreference(key: string, value: string): void;
