@@ -14,6 +14,8 @@ export function createEcoBrowserPreferences(prefix = 'eco') {
     theme: `${prefix}:theme`,
     sessionVisit: `${prefix}:session:visit`,
     cookieTheme: `${prefix}-theme`,
+    cookieMusicVolume: `${prefix}-music-volume`,
+    cookieMusicMuted: `${prefix}-music-muted`,
   });
 
   function readSessionPreference(key) {
@@ -69,11 +71,22 @@ export function createEcoBrowserPreferences(prefix = 'eco') {
     }
   }
 
+  function readIntegerCookie(name, min, max) {
+    if (!Number.isSafeInteger(min) || !Number.isSafeInteger(max) || min > max) return null;
+
+    const value = readCookie(name);
+    if (value === null || !/^-?\d+$/.test(value)) return null;
+
+    const parsed = Number(value);
+    return Number.isSafeInteger(parsed) && parsed >= min && parsed <= max ? parsed : null;
+  }
+
   return Object.freeze({
     storageKeys,
     readSessionPreference,
     writeSessionPreference,
     setCookie,
     readCookie,
+    readIntegerCookie,
   });
 }

@@ -74,3 +74,15 @@ test('reads only configured cookies and handles malformed encoding', () => {
     assert.equal(preferences.readCookie('other-theme'), null);
   });
 });
+
+test('reads bounded integer preference cookies and rejects invalid values', () => {
+  withBrowser({ cookie: 'eco-music-volume=120; eco-music-muted=true; eco-invalid=12x' }, () => {
+    const preferences = createEcoBrowserPreferences();
+
+    assert.equal(preferences.readIntegerCookie('eco-music-volume', 0, 200), 120);
+    assert.equal(preferences.readIntegerCookie('eco-music-volume', 0, 100), null);
+    assert.equal(preferences.readIntegerCookie('eco-music-muted', 0, 200), null);
+    assert.equal(preferences.readIntegerCookie('eco-invalid', 0, 200), null);
+    assert.equal(preferences.readIntegerCookie('eco-music-volume', 201, 200), null);
+  });
+});
