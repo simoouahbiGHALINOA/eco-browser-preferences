@@ -16,6 +16,7 @@ export function createEcoBrowserPreferences(prefix = 'eco') {
     cookieTheme: `${prefix}-theme`,
     cookieMusicVolume: `${prefix}-music-volume`,
     cookieMusicMuted: `${prefix}-music-muted`,
+    cookieMusicShuffle: `${prefix}-music-shuffle`,
   });
 
   function readSessionPreference(key) {

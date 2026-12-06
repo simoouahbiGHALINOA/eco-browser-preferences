@@ -5,6 +5,7 @@ export interface EcoBrowserPreferences {
     cookieTheme: string;
     cookieMusicVolume: string;
     cookieMusicMuted: string;
+    cookieMusicShuffle: string;
   }>;
   readSessionPreference(key: string): string | null;
   writeSessionPreference(key: string, value: string): void;

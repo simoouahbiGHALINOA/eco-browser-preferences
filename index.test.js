@@ -51,6 +51,7 @@ test('keeps preferences scoped to the configured site prefix', () => {
 
     assert.equal(getWrittenCookie().startsWith('noa-world-theme=soft;'), true);
     assert.equal(preferences.storageKeys.cookieTheme, 'noa-world-theme');
+    assert.equal(preferences.storageKeys.cookieMusicShuffle, 'noa-world-music-shuffle');
   });
 });
 
@@ -79,6 +80,7 @@ test('reads bounded integer preference cookies and rejects invalid values', () =
   withBrowser({ cookie: 'eco-music-volume=120; eco-music-muted=true; eco-invalid=12x' }, () => {
     const preferences = createEcoBrowserPreferences();
 
+    assert.equal(preferences.storageKeys.cookieMusicShuffle, 'eco-music-shuffle');
     assert.equal(preferences.readIntegerCookie('eco-music-volume', 0, 200), 120);
     assert.equal(preferences.readIntegerCookie('eco-music-volume', 0, 100), null);
     assert.equal(preferences.readIntegerCookie('eco-music-muted', 0, 200), null);
