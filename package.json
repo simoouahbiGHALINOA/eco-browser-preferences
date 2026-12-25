@@ -1,5 +1,5 @@
 {
-  "name": "eco-browser-preferences",
+  "name": "@eco/browser-preferences",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
