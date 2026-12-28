@@ -18,4 +18,4 @@ computing gzip size...
 [2mdist/[22m[36massets/react-three-Cpf0Q6pG.js              [39m[1m[2m181.44 kB[22m[1m[22m[2m │ gzip:  57.66 kB[22m
 [2mdist/[22m[36massets/main-BscP0IzY.js                     [39m[1m[2m193.47 kB[22m[1m[22m[2m │ gzip:  59.33 kB[22m
 [2mdist/[22m[36massets/three-CzXCQ1VS.js                    [39m[1m[2m718.81 kB[22m[1m[22m[2m │ gzip: 186.84 kB[22m
-[32m✓ built in 8.79s[39m
+[32m✓ built in 15.51s[39m
