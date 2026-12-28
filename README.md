@@ -65,7 +65,26 @@ The repository should be developed and reviewed against explicit contracts and v
 
 ## Repository Structure
 
-Project-specific paths vary. The repository root and its project documentation are the authoritative guides to the current source, tests, configuration, scripts, and supporting assets.
+Project-specific paths vary, but this repository's starter kit keeps one runnable example per language in a separate folder. Each receives an equal **12.5% starter share**; this is a visual comparison, not a claim that the repository contains equal amounts of each language. The site also calculates real source-file shares by bytes and file counts from `src/`, `starters/`, and `api/`, excluding assets, dependencies, and build output. The starter source is explicitly included in GitHub Linguist statistics; GitHub may take time to refresh the repository language bar after a push.
+
+<!-- language-metrics:start -->
+| Language | Equal starter share | Measured source share | Files | File types | Starter |
+|----------|---------------------|-----------------------|-------|------------|---------|
+| 🦀 Rust | 12.5% | 1.2% | 1 | `.rs` | [Open](./starters/rust/README.md) |
+| 🐹 Go | 12.5% | 1.1% | 2 | `.go` | [Open](./starters/go/README.md) |
+| 🐍 Python | 12.5% | 2.6% | 4 | `.py` | [Open](./starters/python/README.md) |
+| 🔷 TypeScript | 12.5% | 35.0% | 19 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
+| ⚡ JavaScript | 12.5% | 29.4% | 8 | `.js, .mjs, .cjs` | [Open](./starters/javascript/README.md) |
+| 🗃️ SQL | 12.5% | 0.9% | 5 | `.sql` | [Open](./starters/sql/README.md) |
+| 🎨 CSS | 12.5% | 28.9% | 6 | `.css` | [Open](./starters/css/README.md) |
+| 🌐 HTML | 12.5% | 0.9% | 2 | `.html, .htm` | [Open](./starters/html/README.md) |
+<!-- language-metrics:end -->
+
+Language metrics are generated with `npm run generate:language-metrics` before development and production builds. See the live cards on the [home page](https://simoouahbiGHALINOA.github.io/#languages). All first-party starter code uses the repository's MIT license; the SPDX headers and root [LICENSE](./LICENSE) are the source of truth.
+
+## 🧰 Separated Starter Kit
+
+Start with the [starter kit guide](./starters/README.md). Each language folder has its own files and run instructions; the [starter validation workflow](./.github/workflows/starter-kits.yml) checks the runnable examples.
 
 ---
 

@@ -11,7 +11,8 @@ export default defineConfig({
   base,
   plugins: [react()],
   build: {
-    chunkSizeWarningLimit: 700,
+    target: 'es2020',
+    chunkSizeWarningLimit: 750,
     rollupOptions: {
       output: {
         manualChunks(id) {
